@@ -11,7 +11,7 @@ The plugin should be installed and activated without any error or trouble.
 
 ---
 
-### page order
+### Page order
 
 Verify the ordering of pages by drag and drop.
 
