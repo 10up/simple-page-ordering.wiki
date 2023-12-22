@@ -10,3 +10,37 @@
 The plugin should be installed and activated without any error or trouble.
 
 ---
+
+### page order
+
+Verify the ordering of pages by drag and drop.
+
+**Test steps**
+
+1. Login with admin
+1. Go to Pages
+1. Drag and drop the pages
+
+**Expected result**
+
+Page Order should be changed by drag and drop the page.
+
+----
+
+### Verify the Simple Page Ordering supported desktop browsers
+
+**Test steps**
+
+1. Open pages and drag and drop the page in Google Chrome
+2. Repeat in Edge
+3. Repeat in FireFox
+4. Repeat in Safari
+
+**Expected result**
+
+Ordering should be supported in all OS browsers without any rendering issues.
+
+---
+
+
+
