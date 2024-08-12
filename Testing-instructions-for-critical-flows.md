@@ -41,7 +41,3 @@ Page Order should be changed by drag and drop the page.
 Ordering should be supported in all OS browsers without any rendering issues.
 
 ---
-
-
-
-test
